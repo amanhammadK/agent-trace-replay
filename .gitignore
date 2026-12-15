@@ -1,6 +1,16 @@
-node_modules/
-.env
-coverage/
-dist/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
 build/
-# ci-trigger
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
